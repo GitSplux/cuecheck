@@ -1,0 +1,7 @@
+1
+00:00:00,000 --> 00:00:02,000
+Why does a pen skip?
+
+2
+00:00:01,900 --> 00:00:03,250
+Watch the ball at the tip.
